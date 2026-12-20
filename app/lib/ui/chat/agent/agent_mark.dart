@@ -1,8 +1,9 @@
 // An external agent's mark: its brand mark (lobe-icons, MIT; see
-// third_party_licenses.dart) on a quiet rounded tile, or its initials when it
-// has none (a custom agent). The marks in assets/agents/ are 192 px, trimmed
-// and scaled so each reads the same size; the one-colour ones (OpenCode, Pi,
-// Goose) are masks drawn in the text colour, so they turn with the theme.
+// third_party_licenses.dart; omp's from omp.sh) on a quiet rounded tile, or
+// its initials when it has none (a custom agent). The marks in assets/agents/
+// are 192 px, trimmed and scaled so each reads the same size; the one-colour
+// ones (OpenCode, Pi, Goose) are masks drawn in the text colour, so they turn
+// with the theme.
 
 import 'package:flutter/material.dart';
 
@@ -10,7 +11,8 @@ import '../../theme/theme.dart';
 import '../empty_actions.dart' show quietCardRim, quietChipFill;
 
 /// The asset of [id]'s mark, and whether it is a one-colour mask; null when
-/// the agent has none. A custom agent named Goose gets Goose's.
+/// the agent has none. A custom agent named Goose gets Goose's, named omp
+/// gets omp's.
 ({String asset, bool mono})? agentMarkOf(String id, {String label = ''}) {
   final name = switch (id) {
     AgentMark.dshId || 'acp:dsh' => 'dsh',
@@ -22,6 +24,7 @@ import '../empty_actions.dart' show quietCardRim, quietChipFill;
     'acp:opencode' => 'opencode',
     'acp:pi' => 'pi',
     _ when label.trim().toLowerCase() == 'goose' => 'goose',
+    _ when label.trim().toLowerCase() == 'omp' => 'omp',
     _ => null,
   };
   if (name == null) return null;

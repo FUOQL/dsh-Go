@@ -276,7 +276,17 @@ Libraries.dev metal-fx, translated to Flutter GLSL.
 | 版权人 | Copyright (c) 2023 LobeHub |
 | 许可 | MIT |
 | 用途 | 外部 Agent 的标志（主机面板「Agent 引擎」、自定义 Agent、换个 Agent 接着做、Agent 新对话页）；标志本身是各家的商标 |
-| 文件 | `app/assets/agents/` 下 8 张 PNG：取 `light/` 里的 `codex-color`、`claude-color`、`antigravity-color`、`gemini-color`、`qwen-color` 与单色的 `opencode`、`goose`、`pi`，裁边后按视觉大小缩放到 192×192（`codex-color` 自带的白色底板已去掉）；单色的三张只用透明度，App 按主题着色 |
+| 文件 | `app/assets/agents/` 下 8 张 PNG：取 `light/` 里的 `codex-color`、`claude-color`、`antigravity-color`、`gemini-color`、`qwen-color` 与单色的 `opencode`、`goose`、`pi`，裁边后按视觉大小缩放到 192×192（`codex-color` 自带的白色底板已去掉）；单色的三张只用透明度，App 按主题着色。另有 omp 的标志见下一节 |
+
+### omp（MIT）
+
+| 项 | 内容 |
+|---|---|
+| 项目 | omp（oh-my-pi），https://github.com/can1357/oh-my-pi ，站点 https://omp.sh |
+| 版权人 | Copyright (c) 2025 Mario Zechner |
+| 许可 | MIT |
+| 用途 | 外部 Agent 的标志（自定义 Agent 名为 omp 时，见 `app/lib/ui/chat/agent/agent_mark.dart`） |
+| 文件 | `app/assets/agents/omp.png`：取 omp.sh 的 `favicon.svg`，π 符号保留渐变，底色由深色改为白色，缩放到 192×192 |
 
 ### jQuery 3.7.1（MIT）
 
